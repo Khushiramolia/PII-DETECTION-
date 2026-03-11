@@ -1,0 +1,81 @@
+2026-03-06T15:06:52 | AUTH | admin | login success
+2026-03-06T15:10:06 | UPLOAD | admin | uploaded customers.sql | ID: 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T15:10:06 | SCAN | admin | scanned 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12 | PII found: 127 | mode: redact
+2026-03-06T15:10:26 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T15:12:25 | AUTH | admin | login success
+2026-03-06T17:58:31 | AUTH | analyst | login success
+2026-03-06T17:58:38 | ACTION | analyst | unauthorized access attempt
+2026-03-06T17:58:45 | AUTH | analyst | logout
+2026-03-06T17:59:01 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:03 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:05 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:08 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:09 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:09 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:14 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:15 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:16 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:16 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:19 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:20 | AUTH | user | login failed - invalid credentials
+2026-03-06T17:59:21 | AUTH | user | login failed - invalid credentials
+2026-03-06T18:04:39 | AUTH | auditor | login success
+2026-03-06T18:04:42 | ACTION | auditor | unauthorized access attempt
+2026-03-06T18:04:57 | ACTION | auditor | unauthorized access attempt
+2026-03-06T18:05:01 | ACTION | auditor | unauthorized access attempt
+2026-03-06T18:07:17 | AUTH | auditor | logout
+2026-03-06T18:07:30 | AUTH | admin | login success
+2026-03-06T18:07:57 | UPLOAD | admin | uploaded hospital_records.json | ID: c62de6a0-24d4-4f8e-ac57-5bde88c26545
+2026-03-06T18:07:57 | SCAN | admin | scanned c62de6a0-24d4-4f8e-ac57-5bde88c26545 | PII found: 47 | mode: redact
+2026-03-06T18:09:18 | VIEW | admin | viewed result for c62de6a0-24d4-4f8e-ac57-5bde88c26545
+2026-03-06T18:09:22 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T18:09:24 | VIEW | admin | viewed result for c62de6a0-24d4-4f8e-ac57-5bde88c26545
+2026-03-06T18:09:45 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T18:10:45 | AUTH | admin | logout
+2026-03-06T20:02:27 | AUTH | admin | login success
+2026-03-06T20:41:27 | AUTH | admin | login success
+2026-03-06T20:41:48 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T20:42:07 | VIEW | admin | viewed result for c62de6a0-24d4-4f8e-ac57-5bde88c26545
+2026-03-06T20:50:19 | VIEW | admin | viewed result for c62de6a0-24d4-4f8e-ac57-5bde88c26545
+2026-03-06T20:52:05 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T21:09:24 | AUTH | admin | logout
+2026-03-06T21:09:40 | AUTH | admin | login success
+2026-03-06T21:11:09 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T21:19:04 | AUTH | admin | logout
+2026-03-06T21:19:10 | AUTH | admin | login success
+2026-03-06T21:37:27 | AUTH | admin | logout
+2026-03-06T21:37:43 | AUTH | auditor | login success
+2026-03-06T21:37:45 | ACTION | auditor | unauthorized access attempt
+2026-03-06T21:38:00 | ACTION | auditor | unauthorized access attempt
+2026-03-06T21:38:29 | AUTH | auditor | logout
+2026-03-06T21:38:40 | AUTH | admin | login success
+2026-03-06T21:38:44 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-06T21:54:52 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-07T08:07:08 | AUTH | admin | login success
+2026-03-07T08:07:29 | AUTH | admin | logout
+2026-03-07T08:07:38 | AUTH | admin | login success
+2026-03-07T08:07:51 | UPLOAD | admin | uploaded resume_pii.txt | ID: 567b9702-ede6-4600-a266-dbd37bd3f082
+2026-03-07T08:07:51 | SCAN | admin | scanned 567b9702-ede6-4600-a266-dbd37bd3f082 | PII found: 38 | mode: redact
+2026-03-07T08:12:23 | VIEW | admin | viewed result for c62de6a0-24d4-4f8e-ac57-5bde88c26545
+2026-03-07T08:12:42 | VIEW | admin | viewed result for 567b9702-ede6-4600-a266-dbd37bd3f082
+2026-03-07T08:13:25 | VIEW | admin | viewed result for 567b9702-ede6-4600-a266-dbd37bd3f082
+2026-03-07T08:14:22 | VIEW | admin | viewed result for 1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12
+2026-03-07T09:09:13 | AUTH | adminadmin | login failed - invalid credentials
+2026-03-07T09:09:53 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:10:17 | AUTH | adminadmin | login failed - invalid credentials
+2026-03-07T09:10:38 | AUTH | adminadmin | login failed - invalid credentials
+2026-03-07T09:10:58 | AUTH | admin | login success
+2026-03-07T09:13:38 | AUTH | admin | logout
+2026-03-07T09:13:40 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:13:46 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:13:54 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:14:51 | AUTH | adminadmin | login failed - invalid credentials
+2026-03-07T09:15:01 | AUTH | adminadmin | login failed - invalid credentials
+2026-03-07T09:15:23 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:15:59 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:17:03 | AUTH | admin | login failed - invalid credentials
+2026-03-07T09:22:08 | AUTH | adminadmin | login failed - invalid credentials
+2026-03-07T09:22:25 | AUTH | admin | login success
+2026-03-07T09:23:06 | UPLOAD | admin | uploaded sample_pii.txt | ID: 662c139c-cdcb-49cf-b1dc-1732cd337856
+2026-03-07T09:23:06 | SCAN | admin | scanned 662c139c-cdcb-49cf-b1dc-1732cd337856 | PII found: 5 | mode: redact
+2026-03-07T09:24:00 | AUTH | admin | logout

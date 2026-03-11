@@ -1,0 +1,406 @@
+{
+  "file_id": "c62de6a0-24d4-4f8e-ac57-5bde88c26545",
+  "filename": "hospital_records.json",
+  "processed_at": "2026-03-06T18:07:57.401951",
+  "masking_mode": "redact",
+  "total_pii_found": 47,
+  "pii_detected": {
+    "email": [
+      "admin@hospital.in",
+      "aarav.mehta@gmail.com",
+      "kavya.mehta@family.com",
+      "priya.sharma@hospital.in",
+      "kavya.nair@example.com",
+      "suresh.nair@example.com",
+      "rohan.verma@hospital.in",
+      "kavya.billing@example.com",
+      "vikram.g@personal.net",
+      "sneha.iyer@hospital.in",
+      "ananya.das@gmail.com"
+    ],
+    "phone": [
+      "9876543210",
+      "9999988888",
+      "9988776655",
+      "8765432109",
+      "9871234560",
+      "7890123456",
+      "7654321098",
+      "+91-9234567801"
+    ],
+    "pan": [
+      "ABCDE1234F",
+      "DEFGH6789I",
+      "YZABC8901D",
+      "AAPFU0939F"
+    ],
+    "aadhaar": [
+      "4821 7391 6625",
+      "123456789012",
+      "5555 7391 8821",
+      "789012345678",
+      "4111 1111 1111",
+      "8901 2345 6789"
+    ],
+    "ip": [
+      "192.168.1.105",
+      "10.0.0.55",
+      "192.168.1.101",
+      "172.16.0.10",
+      "198.51.100.5"
+    ],
+    "credit_card": [
+      "4111 1111 1111 1234"
+    ],
+    "pincode": [
+      "380001",
+      "600002"
+    ],
+    "name": [
+      "Aarav Mehta",
+      "date_of_birth",
+      "B+",
+      "Patel Nagar",
+      "Kavya Mehta",
+      "Priya Sharma",
+      "Anna Salai",
+      "Ground Floor",
+      "Rohan Verma",
+      "Vikram Gupta"
+    ]
+  },
+  "pii_entities": [
+    {
+      "type": "EMAIL",
+      "value": "admin@hospital.in",
+      "start": 112,
+      "end": 129,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "aarav.mehta@gmail.com",
+      "start": 535,
+      "end": 556,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "kavya.mehta@family.com",
+      "start": 1165,
+      "end": 1187,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "priya.sharma@hospital.in",
+      "start": 1632,
+      "end": 1656,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "kavya.nair@example.com",
+      "start": 2226,
+      "end": 2248,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "suresh.nair@example.com",
+      "start": 2752,
+      "end": 2775,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "rohan.verma@hospital.in",
+      "start": 3163,
+      "end": 3186,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "kavya.billing@example.com",
+      "start": 3355,
+      "end": 3380,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "vikram.g@personal.net",
+      "start": 3683,
+      "end": 3704,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "sneha.iyer@hospital.in",
+      "start": 4405,
+      "end": 4427,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "ananya.das@gmail.com",
+      "start": 4588,
+      "end": 4608,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9876543210",
+      "start": 585,
+      "end": 595,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9999988888",
+      "start": 634,
+      "end": 644,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9988776655",
+      "start": 1126,
+      "end": 1136,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "8765432109",
+      "start": 1685,
+      "end": 1695,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9871234560",
+      "start": 2713,
+      "end": 2723,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "7890123456",
+      "start": 2940,
+      "end": 2950,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "7654321098",
+      "start": 3215,
+      "end": 3225,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "+91-9234567801",
+      "start": 3733,
+      "end": 3747,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "ABCDE1234F",
+      "start": 496,
+      "end": 506,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "DEFGH6789I",
+      "start": 2187,
+      "end": 2197,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "YZABC8901D",
+      "start": 3644,
+      "end": 3654,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAPFU0939F",
+      "start": 3836,
+      "end": 3846,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "4821 7391 6625",
+      "start": 455,
+      "end": 469,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "123456789012",
+      "start": 1365,
+      "end": 1377,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "5555 7391 8821",
+      "start": 2146,
+      "end": 2160,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "789012345678",
+      "start": 2940,
+      "end": 2952,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "4111 1111 1111",
+      "start": 3299,
+      "end": 3313,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "8901 2345 6789",
+      "start": 3603,
+      "end": 3617,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.105",
+      "start": 1820,
+      "end": 1833,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "10.0.0.55",
+      "start": 4092,
+      "end": 4101,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.101",
+      "start": 4266,
+      "end": 4279,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "172.16.0.10",
+      "start": 4449,
+      "end": 4460,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "198.51.100.5",
+      "start": 4630,
+      "end": 4642,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "4111 1111 1111 1234",
+      "start": 3299,
+      "end": 3318,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "380001",
+      "start": 859,
+      "end": 865,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "600002",
+      "start": 2494,
+      "end": 2500,
+      "method": "regex"
+    },
+    {
+      "type": "NAME",
+      "value": "Aarav Mehta",
+      "start": 295,
+      "end": 306,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "date_of_birth",
+      "start": 326,
+      "end": 339,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "B+",
+      "start": 422,
+      "end": 424,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Patel Nagar",
+      "start": 710,
+      "end": 721,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Kavya Mehta",
+      "start": 1048,
+      "end": 1059,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Priya Sharma",
+      "start": 1591,
+      "end": 1603,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Anna Salai",
+      "start": 2353,
+      "end": 2363,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Ground Floor",
+      "start": 2365,
+      "end": 2377,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Rohan Verma",
+      "start": 3123,
+      "end": 3134,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Vikram Gupta",
+      "start": 3513,
+      "end": 3525,
+      "method": "spacy"
+    }
+  ],
+  "original_text": "{\n    \"system\": \"HospitalManagementSystem v3.1\",\n    \"export_date\": \"2024-01-15T09:30:00Z\",\n    \"exported_by\": \"admin@hospital.in\",\n    \"records\": [\n        {\n            \"patient_id\": \"PT-2024-001\",\n            \"admission_date\": \"2024-01-10\",\n            \"personal\": {\n                \"name\": \"Aarav Mehta\",\n                \"date_of_birth\": \"15/08/1990\",\n                \"gender\": \"Male\",\n                \"blood_group\": \"B+\",\n                \"aadhaar\": \"4821 7391 6625\",\n                \"pan\": \"ABCDE1234F\",\n                \"email\": \"aarav.mehta@gmail.com\",\n                \"phone\": \"9876543210\",\n                \"alternate_phone\": \"9999988888\",\n                \"address\": {\n                    \"line1\": \"42, Patel Nagar, Near Railway Station\",\n                    \"city\": \"Ahmedabad\",\n                    \"state\": \"Gujarat\",\n                    \"pincode\": \"380001\"\n                },\n                \"passport\": \"A1234567\",\n                \"vehicle_number\": \"GJ01AB1234\"\n            },\n            \"emergency_contact\": {\n                \"name\": \"Kavya Mehta\",\n                \"relation\": \"Mother\",\n                \"phone\": \"9988776655\",\n                \"email\": \"kavya.mehta@family.com\"\n            },\n            \"insurance\": {\n                \"provider\": \"Star Health Insurance\",\n                \"policy_number\": \"SHI-9876543\",\n                \"bank_account\": \"123456789012\",\n                \"ifsc\": \"SBIN0001234\",\n                \"upi_id\": \"aarav.mehta@oksbi\"\n            },\n            \"diagnosis\": \"Hypertension Stage 1\",\n            \"treating_doctor\": {\n                \"name\": \"Dr. Priya Sharma\",\n                \"email\": \"priya.sharma@hospital.in\",\n                \"phone\": \"8765432109\"\n            },\n            \"login_info\": {\n                \"username\": \"aarav_mehta_90\",\n                \"last_login_ip\": \"192.168.1.105\",\n                \"mac_address\": \"00:1A:2B:3C:4D:5E\"\n            }\n        },\n        {\n            \"patient_id\": \"PT-2024-002\",\n            \"admission_date\": \"2024-01-12\",\n            \"personal\": {\n                \"name\": \"Kavya Nair\",\n                \"date_of_birth\": \"30/06/1995\",\n                \"aadhaar\": \"5555 7391 8821\",\n                \"pan\": \"DEFGH6789I\",\n                \"email\": \"kavya.nair@example.com\",\n                \"phone\": \"9988776655\",\n                \"address\": {\n                    \"line1\": \"23, Anna Salai, Ground Floor\",\n                    \"city\": \"Chennai\",\n                    \"state\": \"Tamil Nadu\",\n                    \"pincode\": \"600002\"\n                },\n                \"passport\": \"C5432198\"\n            },\n            \"emergency_contact\": {\n                \"name\": \"Suresh Nair\",\n                \"relation\": \"Father\",\n                \"phone\": \"9871234560\",\n                \"email\": \"suresh.nair@example.com\"\n            },\n            \"insurance\": {\n                \"provider\": \"HDFC Ergo\",\n                \"policy_number\": \"HE-1234567\",\n                \"bank_account\": \"789012345678\",\n                \"ifsc\": \"AXIS0004567\"\n            },\n            \"diagnosis\": \"Type 2 Diabetes Mellitus\",\n            \"treating_doctor\": {\n                \"name\": \"Dr. Rohan Verma\",\n                \"email\": \"rohan.verma@hospital.in\",\n                \"phone\": \"7654321098\"\n            },\n            \"payment\": {\n                \"credit_card\": \"4111 1111 1111 1234\",\n                \"billing_email\": \"kavya.billing@example.com\"\n            }\n        },\n        {\n            \"patient_id\": \"PT-2024-003\",\n            \"personal\": {\n                \"name\": \"Mr. Vikram Gupta\",\n                \"date_of_birth\": \"03/09/1991\",\n                \"aadhaar\": \"8901 2345 6789\",\n                \"pan\": \"YZABC8901D\",\n                \"email\": \"vikram.g@personal.net\",\n                \"phone\": \"+91-9234567801\",\n                \"vehicle_number\": \"DL01KL2345\"\n            },\n            \"gstin\": \"27AAPFU0939F1ZV\",\n            \"ssn\": \"123-45-6789\",\n            \"credentials\": {\n                \"username\": \"vikram_gupta_91\",\n                \"password\": \"V1kr@m#Secure2024\",\n                \"api_token\": \"sk-NhR9xK2pQ7mL4wT6\",\n                \"login_ip\": \"10.0.0.55\"\n            }\n        }\n    ],\n    \"system_logs\": [\n        {\n            \"ts\": \"2024-01-15 09:23:11\",\n            \"user\": \"admin@hospital.in\",\n            \"ip\": \"192.168.1.101\",\n            \"action\": \"Record accessed\"\n        },\n        {\n            \"ts\": \"2024-01-15 10:45:33\",\n            \"user\": \"sneha.iyer@hospital.in\",\n            \"ip\": \"172.16.0.10\",\n            \"action\": \"Report downloaded\"\n        },\n        {\n            \"ts\": \"2024-01-15 11:00:01\",\n            \"user\": \"ananya.das@gmail.com\",\n            \"ip\": \"198.51.100.5\",\n            \"action\": \"Patient updated\"\n        }\n    ]\n}",
+  "sanitized_text": "{\n    \"system\": \"HospitalManagementSystem v3.1\",\n    \"export_date\": \"2024-01-15T09:30:00Z\",\n    \"exported_by\": \"[EMAIL_REDACTED]\",\n    \"records\": [\n        {\n            \"patient_id\": \"PT-2024-001\",\n            \"admission_date\": \"2024-01-10\",\n            \"personal\": {\n                \"name\": \"[NAME_REDACTED]\",\n                \"[NAME_REDACTED]\": \"15/08/1990\",\n                \"gender\": \"Male\",\n                \"blood_group\": \"[NAME_REDACTED]\",\n                \"aadhaar\": \"[AADHAAR_REDACTED]\",\n                \"pan\": \"[PAN_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\",\n                \"phone\": \"[PHONE_REDACTED]\",\n                \"alternate_phone\": \"[PHONE_REDACTED]\",\n                \"address\": {\n                    \"line1\": \"42, [NAME_REDACTED], Near Railway Station\",\n                    \"city\": \"Ahmedabad\",\n                    \"state\": \"Gujarat\",\n                    \"pincode\": \"[PINCODE_REDACTED]\"\n                },\n                \"passport\": \"A1234567\",\n                \"vehicle_number\": \"GJ01AB1234\"\n            },\n            \"emergency_contact\": {\n                \"name\": \"[NAME_REDACTED]\",\n                \"relation\": \"Mother\",\n                \"phone\": \"[PHONE_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\"\n            },\n            \"insurance\": {\n                \"provider\": \"Star Health Insurance\",\n                \"policy_number\": \"SHI-9876543\",\n                \"bank_account\": \"[AADHAAR_REDACTED]\",\n                \"ifsc\": \"SBIN0001234\",\n                \"upi_id\": \"aarav.mehta@oksbi\"\n            },\n            \"diagnosis\": \"Hypertension Stage 1\",\n            \"treating_doctor\": {\n                \"name\": \"Dr. [NAME_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\",\n                \"phone\": \"[PHONE_REDACTED]\"\n            },\n            \"login_info\": {\n                \"username\": \"aarav_mehta_90\",\n                \"last_login_ip\": \"[IP_REDACTED]\",\n                \"mac_address\": \"00:1A:2B:3C:4D:5E\"\n            }\n        },\n        {\n            \"patient_id\": \"PT-2024-002\",\n            \"admission_date\": \"2024-01-12\",\n            \"personal\": {\n                \"name\": \"Kavya Nair\",\n                \"[NAME_REDACTED]\": \"30/06/1995\",\n                \"aadhaar\": \"[AADHAAR_REDACTED]\",\n                \"pan\": \"[PAN_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\",\n                \"phone\": \"[PHONE_REDACTED]\",\n                \"address\": {\n                    \"line1\": \"23, [NAME_REDACTED], [NAME_REDACTED]\",\n                    \"city\": \"Chennai\",\n                    \"state\": \"Tamil Nadu\",\n                    \"pincode\": \"[PINCODE_REDACTED]\"\n                },\n                \"passport\": \"C5432198\"\n            },\n            \"emergency_contact\": {\n                \"name\": \"Suresh Nair\",\n                \"relation\": \"Father\",\n                \"phone\": \"[PHONE_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\"\n            },\n            \"insurance\": {\n                \"provider\": \"HDFC Ergo\",\n                \"policy_number\": \"HE-1234567\",\n                \"bank_account\": \"[PHONE_REDACTED]78\",\n                \"ifsc\": \"AXIS0004567\"\n            },\n            \"diagnosis\": \"Type 2 Diabetes Mellitus\",\n            \"treating_doctor\": {\n                \"name\": \"Dr. [NAME_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\",\n                \"phone\": \"[PHONE_REDACTED]\"\n            },\n            \"payment\": {\n                \"credit_card\": \"[AADHAAR_REDACTED] 1234\",\n                \"billing_email\": \"[EMAIL_REDACTED]\"\n            }\n        },\n        {\n            \"patient_id\": \"PT-2024-003\",\n            \"personal\": {\n                \"name\": \"Mr. [NAME_REDACTED]\",\n                \"[NAME_REDACTED]\": \"03/09/1991\",\n                \"aadhaar\": \"[AADHAAR_REDACTED]\",\n                \"pan\": \"[PAN_REDACTED]\",\n                \"email\": \"[EMAIL_REDACTED]\",\n                \"phone\": \"[PHONE_REDACTED]\",\n                \"vehicle_number\": \"DL01KL2345\"\n            },\n            \"gstin\": \"27[PAN_REDACTED]1ZV\",\n            \"ssn\": \"123-45-6789\",\n            \"credentials\": {\n                \"username\": \"vikram_gupta_91\",\n                \"password\": \"V1kr@m#Secure2024\",\n                \"api_token\": \"sk-NhR9xK2pQ7mL4wT6\",\n                \"login_ip\": \"[IP_REDACTED]\"\n            }\n        }\n    ],\n    \"system_logs\": [\n        {\n            \"ts\": \"2024-01-15 09:23:11\",\n            \"user\": \"[EMAIL_REDACTED]\",\n            \"ip\": \"[IP_REDACTED]\",\n            \"action\": \"Record accessed\"\n        },\n        {\n            \"ts\": \"2024-01-15 10:45:33\",\n            \"user\": \"[EMAIL_REDACTED]\",\n            \"ip\": \"[IP_REDACTED]\",\n            \"action\": \"Report downloaded\"\n        },\n        {\n            \"ts\": \"2024-01-15 11:00:01\",\n            \"user\": \"[EMAIL_REDACTED]\",\n            \"ip\": \"[IP_REDACTED]\",\n            \"action\": \"Patient updated\"\n        }\n    ]\n}",
+  "status": "success"
+}

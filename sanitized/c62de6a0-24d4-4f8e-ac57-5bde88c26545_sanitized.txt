@@ -1,0 +1,135 @@
+{
+    "system": "HospitalManagementSystem v3.1",
+    "export_date": "2024-01-15T09:30:00Z",
+    "exported_by": "[EMAIL_REDACTED]",
+    "records": [
+        {
+            "patient_id": "PT-2024-001",
+            "admission_date": "2024-01-10",
+            "personal": {
+                "name": "[NAME_REDACTED]",
+                "[NAME_REDACTED]": "15/08/1990",
+                "gender": "Male",
+                "blood_group": "[NAME_REDACTED]",
+                "aadhaar": "[AADHAAR_REDACTED]",
+                "pan": "[PAN_REDACTED]",
+                "email": "[EMAIL_REDACTED]",
+                "phone": "[PHONE_REDACTED]",
+                "alternate_phone": "[PHONE_REDACTED]",
+                "address": {
+                    "line1": "42, [NAME_REDACTED], Near Railway Station",
+                    "city": "Ahmedabad",
+                    "state": "Gujarat",
+                    "pincode": "[PINCODE_REDACTED]"
+                },
+                "passport": "A1234567",
+                "vehicle_number": "GJ01AB1234"
+            },
+            "emergency_contact": {
+                "name": "[NAME_REDACTED]",
+                "relation": "Mother",
+                "phone": "[PHONE_REDACTED]",
+                "email": "[EMAIL_REDACTED]"
+            },
+            "insurance": {
+                "provider": "Star Health Insurance",
+                "policy_number": "SHI-9876543",
+                "bank_account": "[AADHAAR_REDACTED]",
+                "ifsc": "SBIN0001234",
+                "upi_id": "aarav.mehta@oksbi"
+            },
+            "diagnosis": "Hypertension Stage 1",
+            "treating_doctor": {
+                "name": "Dr. [NAME_REDACTED]",
+                "email": "[EMAIL_REDACTED]",
+                "phone": "[PHONE_REDACTED]"
+            },
+            "login_info": {
+                "username": "aarav_mehta_90",
+                "last_login_ip": "[IP_REDACTED]",
+                "mac_address": "00:1A:2B:3C:4D:5E"
+            }
+        },
+        {
+            "patient_id": "PT-2024-002",
+            "admission_date": "2024-01-12",
+            "personal": {
+                "name": "Kavya Nair",
+                "[NAME_REDACTED]": "30/06/1995",
+                "aadhaar": "[AADHAAR_REDACTED]",
+                "pan": "[PAN_REDACTED]",
+                "email": "[EMAIL_REDACTED]",
+                "phone": "[PHONE_REDACTED]",
+                "address": {
+                    "line1": "23, [NAME_REDACTED], [NAME_REDACTED]",
+                    "city": "Chennai",
+                    "state": "Tamil Nadu",
+                    "pincode": "[PINCODE_REDACTED]"
+                },
+                "passport": "C5432198"
+            },
+            "emergency_contact": {
+                "name": "Suresh Nair",
+                "relation": "Father",
+                "phone": "[PHONE_REDACTED]",
+                "email": "[EMAIL_REDACTED]"
+            },
+            "insurance": {
+                "provider": "HDFC Ergo",
+                "policy_number": "HE-1234567",
+                "bank_account": "[PHONE_REDACTED]78",
+                "ifsc": "AXIS0004567"
+            },
+            "diagnosis": "Type 2 Diabetes Mellitus",
+            "treating_doctor": {
+                "name": "Dr. [NAME_REDACTED]",
+                "email": "[EMAIL_REDACTED]",
+                "phone": "[PHONE_REDACTED]"
+            },
+            "payment": {
+                "credit_card": "[AADHAAR_REDACTED] 1234",
+                "billing_email": "[EMAIL_REDACTED]"
+            }
+        },
+        {
+            "patient_id": "PT-2024-003",
+            "personal": {
+                "name": "Mr. [NAME_REDACTED]",
+                "[NAME_REDACTED]": "03/09/1991",
+                "aadhaar": "[AADHAAR_REDACTED]",
+                "pan": "[PAN_REDACTED]",
+                "email": "[EMAIL_REDACTED]",
+                "phone": "[PHONE_REDACTED]",
+                "vehicle_number": "DL01KL2345"
+            },
+            "gstin": "27[PAN_REDACTED]1ZV",
+            "ssn": "123-45-6789",
+            "credentials": {
+                "username": "vikram_gupta_91",
+                "password": "V1kr@m#Secure2024",
+                "api_token": "sk-NhR9xK2pQ7mL4wT6",
+                "login_ip": "[IP_REDACTED]"
+            }
+        }
+    ],
+    "system_logs": [
+        {
+            "ts": "2024-01-15 09:23:11",
+            "user": "[EMAIL_REDACTED]",
+            "ip": "[IP_REDACTED]",
+            "action": "Record accessed"
+        },
+        {
+            "ts": "2024-01-15 10:45:33",
+            "user": "[EMAIL_REDACTED]",
+            "ip": "[IP_REDACTED]",
+            "action": "Report downloaded"
+        },
+        {
+            "ts": "2024-01-15 11:00:01",
+            "user": "[EMAIL_REDACTED]",
+            "ip": "[IP_REDACTED]",
+            "action": "Patient updated"
+        }
+    ]
+}

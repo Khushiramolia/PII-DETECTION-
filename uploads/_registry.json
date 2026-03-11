@@ -1,0 +1,42 @@
+{
+  "1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12": {
+    "file_id": "1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12",
+    "original_filename": "customers.sql",
+    "stored_filename": "1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12.sql",
+    "path": "C:\\Users\\mihir\\Desktop\\M.TECH CYBER\\Hackathon - Tribastion\\PII DATA SANITIZATION PLAFORM\\backend\\../uploads\\1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12.sql",
+    "uploaded_at": "2026-03-06T15:10:06.131710",
+    "size_bytes": 5004,
+    "status": "sanitized",
+    "sanitized_path": "C:\\Users\\mihir\\Desktop\\M.TECH CYBER\\Hackathon - Tribastion\\PII DATA SANITIZATION PLAFORM\\backend\\../sanitized\\1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12_sanitized.txt"
+  },
+  "c62de6a0-24d4-4f8e-ac57-5bde88c26545": {
+    "file_id": "c62de6a0-24d4-4f8e-ac57-5bde88c26545",
+    "original_filename": "hospital_records.json",
+    "stored_filename": "c62de6a0-24d4-4f8e-ac57-5bde88c26545.json",
+    "path": "C:\\Users\\mihir\\Desktop\\M.TECH CYBER\\Hackathon - Tribastion\\PII DATA SANITIZATION PLAFORM\\backend\\../uploads\\c62de6a0-24d4-4f8e-ac57-5bde88c26545.json",
+    "uploaded_at": "2026-03-06T18:07:57.090663",
+    "size_bytes": 3720,
+    "status": "sanitized",
+    "sanitized_path": "C:\\Users\\mihir\\Desktop\\M.TECH CYBER\\Hackathon - Tribastion\\PII DATA SANITIZATION PLAFORM\\backend\\../sanitized\\c62de6a0-24d4-4f8e-ac57-5bde88c26545_sanitized.txt"
+  },
+  "567b9702-ede6-4600-a266-dbd37bd3f082": {
+    "file_id": "567b9702-ede6-4600-a266-dbd37bd3f082",
+    "original_filename": "resume_pii.txt",
+    "stored_filename": "567b9702-ede6-4600-a266-dbd37bd3f082.txt",
+    "path": "C:\\Users\\mihir\\Desktop\\M.TECH CYBER\\Hackathon - Tribastion\\PII DATA SANITIZATION PLAFORM\\backend\\../uploads\\567b9702-ede6-4600-a266-dbd37bd3f082.txt",
+    "uploaded_at": "2026-03-07T08:07:51.187310",
+    "size_bytes": 3760,
+    "status": "sanitized",
+    "sanitized_path": "C:\\Users\\mihir\\Desktop\\M.TECH CYBER\\Hackathon - Tribastion\\PII DATA SANITIZATION PLAFORM\\backend\\../sanitized\\567b9702-ede6-4600-a266-dbd37bd3f082_sanitized.txt"
+  },
+  "662c139c-cdcb-49cf-b1dc-1732cd337856": {
+    "file_id": "662c139c-cdcb-49cf-b1dc-1732cd337856",
+    "original_filename": "sample_pii.txt",
+    "stored_filename": "662c139c-cdcb-49cf-b1dc-1732cd337856.txt",
+    "path": "/Users/Admin/Downloads/PII DATA SANITIZATION PLAFORM/backend/../uploads/662c139c-cdcb-49cf-b1dc-1732cd337856.txt",
+    "uploaded_at": "2026-03-07T09:23:06.677688",
+    "size_bytes": 165,
+    "status": "sanitized",
+    "sanitized_path": "/Users/Admin/Downloads/PII DATA SANITIZATION PLAFORM/backend/../sanitized/662c139c-cdcb-49cf-b1dc-1732cd337856_sanitized.txt"
+  }
+}

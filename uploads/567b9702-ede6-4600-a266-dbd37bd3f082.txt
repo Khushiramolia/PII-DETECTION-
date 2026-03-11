@@ -1,0 +1,82 @@
+CURRICULUM VITAE
+════════════════════════════════════════════════════════
+
+PERSONAL INFORMATION
+──────────────────────────────────────────────────────────
+Name            : Aarav Mehta
+Date of Birth   : 15th August 1990
+Email           : aarav.mehta@gmail.com
+Alternate Email : aarav.work@company.in
+Phone           : +91 9876543210
+Alternate Phone : 9999988888
+Address         : 42, Patel Nagar, Near Railway Station,
+                  Ahmedabad, Gujarat - 380001
+
+IDENTITY DOCUMENTS
+──────────────────────────────────────────────────────────
+Aadhaar Number  : 4821 7391 6625
+PAN Card        : ABCDE1234F
+Passport No     : A1234567
+Voter ID        : GJA1234567
+Driving License : GJ0220140012345
+Vehicle Number  : GJ01AB1234
+
+FINANCIAL DETAILS
+──────────────────────────────────────────────────────────
+Bank            : State Bank of India
+Account Number  : 123456789012
+IFSC Code       : SBIN0001234
+Branch          : Ahmedabad Main
+GSTIN           : 24AAPFU0939F1ZV
+Credit Card     : 4111 1111 1111 1234
+
+DIGITAL IDENTITY
+──────────────────────────────────────────────────────────
+LinkedIn        : linkedin.com/in/aarav-mehta
+Username        : aarav_mehta_90
+Password        : Aarav@Secure#2024
+API Key         : sk-NhR9xK2pQ7mL4wT6yZ3
+IP Address      : 192.168.1.105
+MAC Address     : 00:1A:2B:3C:4D:5E
+SSN (US visa)   : 123-45-6789
+
+OBJECTIVE
+──────────────────────────────────────────────────────────
+Experienced software engineer with 8+ years in full-stack
+development and cybersecurity, seeking a senior role in a
+technology company focused on data protection.
+
+EDUCATION
+──────────────────────────────────────────────────────────
+B.Tech Computer Science    — IIT Bombay         (2008-2012)
+M.Tech Cybersecurity       — Nirma University   (2012-2014)
+
+WORK EXPERIENCE
+──────────────────────────────────────────────────────────
+Senior Software Engineer
+TechCorp India Pvt. Ltd., Bangalore (June 2016 – Present)
+  Contact: manager@techcorp.in | Phone: 9000012345
+
+Software Developer
+StartupXYZ Pvt. Ltd., Pune (Jan 2014 – May 2016)
+  Contact: hr@startupxyz.com | Phone: 8000023456
+
+REFERENCES
+──────────────────────────────────────────────────────────
+1. Dr. Priya Sharma
+   Email   : priya.sharma@hospital.in
+   Phone   : 8765432109
+   Aadhaar : 1234 5678 9012
+
+2. Mr. Rohan Verma
+   Email   : rohan.verma@company.com
+   Phone   : 7654321098
+   Vehicle : GJ05CD5678
+   PAN     : PQRST9012U
+
+EMERGENCY CONTACT
+──────────────────────────────────────────────────────────
+Name     : Mrs. Kavya Mehta (Mother)
+Phone    : 9988776655
+Email    : kavya.mehta@family.com
+Aadhaar  : 5555 7391 8821

@@ -1,0 +1,6 @@
+User: Jane Smith
+Email: jane.smith@gmail.com
+Phone: (555) 010-9988
+Address: 123 Maple Avenue, Springfield, IL 62704
+IP: 192.168.1.45
+Credit Card: 4111-2222-3333-4444

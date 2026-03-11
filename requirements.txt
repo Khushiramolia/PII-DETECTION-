@@ -1,0 +1,22 @@
+# ── Person 1: Core API ────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ── Person 2: Auth & Security ─────────────────────────────────────────────────
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+
+# ── Person 3: File Processing & Sanitization ──────────────────────────────────
+pdfplumber
+python-docx
+pandas
+Pillow
+pytesseract
+
+# ── Person 3: Test File Generator ─────────────────────────────────────────────
+reportlab
+
+# ── Person 5: PII Detection ───────────────────────────────────────────────────
+spacy

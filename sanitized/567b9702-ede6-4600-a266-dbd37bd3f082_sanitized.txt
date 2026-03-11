@@ -1,0 +1,81 @@
+CURRICULUM VITAE
+[NAME_REDACTED]
+
+PERSONAL INFORMATION
+──────────────────────────────────────────────────────────
+Name            : [NAME_REDACTED]   : 15th August 1990
+[NAME_REDACTED]           : [EMAIL_REDACTED]
+Alternate [NAME_REDACTED] : [EMAIL_REDACTED]
+Phone           : [PHONE_REDACTED]
+Alternate Phone : [PHONE_REDACTED]
+Address         : 42, [NAME_REDACTED], [NAME_REDACTED],
+                  [CITY_REDACTED], [CITY_REDACTED] - [PINCODE_REDACTED]
+
+IDENTITY DOCUMENTS
+──────────────────────────────────────────────────────────
+[NAME_REDACTED] Number  : [AADHAAR_REDACTED]
+PAN Card        : [PAN_REDACTED]
+Passport No     : A1234567
+Voter ID        : GJA1234567
+Driving License : GJ0220140012345
+Vehicle Number  : GJ01AB1234
+
+FINANCIAL DETAILS
+──────────────────────────────────────────────────────────
+Bank            : State Bank of India
+Account Number  : [AADHAAR_REDACTED]
+IFSC Code       : SBIN0001234
+Branch          : [CITY_REDACTED] Main
+GSTIN           : 24[PAN_REDACTED]1ZV
+Credit Card     : [AADHAAR_REDACTED] 1234
+
+DIGITAL IDENTITY
+──────────────────────────────────────────────────────────
+LinkedIn        : linkedin.com/in/aarav-mehta
+Username        : aarav_mehta_90
+Password        : Aarav@Secure#2024
+API Key         : sk-NhR9xK2pQ7mL4wT6yZ3
+IP Address      : [IP_REDACTED]
+MAC Address     : 00:1A:2B:3C:4D:5E
+SSN ([CITY_REDACTED] visa)   : 123-45-6789
+
+OBJECTIVE
+──────────────────────────────────────────────────────────
+Experienced software engineer with 8+ years in full-stack
+development and cybersecurity, seeking a senior role in a
+technology company focused on data protection.
+
+EDUCATION
+──────────────────────────────────────────────────────────
+B.Tech Computer Science    — IIT Bombay         (2008-2012)
+M.Tech Cybersecurity       — Nirma University   (2012-2014)
+
+WORK EXPERIENCE
+──────────────────────────────────────────────────────────
+Senior Software Engineer
+TechCorp India Pvt. Ltd., [NAME_REDACTED] (June 2016 – Present)
+  Contact: [EMAIL_REDACTED] | Phone: [PHONE_REDACTED]
+
+Software Developer
+StartupXYZ Pvt. Ltd., Pune (Jan 2014 – May 2016)
+  Contact: [EMAIL_REDACTED] | Phone: [PHONE_REDACTED]
+
+REFERENCES
+──────────────────────────────────────────────────────────
+1. Dr. [NAME_REDACTED]
+   [NAME_REDACTED]   : [EMAIL_REDACTED]
+   Phone   : [PHONE_REDACTED]
+   [NAME_REDACTED] : [AADHAAR_REDACTED]
+
+2. Mr. [NAME_REDACTED]
+   [NAME_REDACTED]   : [EMAIL_REDACTED]
+   Phone   : [PHONE_REDACTED]
+   Vehicle : GJ05CD5678
+   PAN     : [PAN_REDACTED]
+
+EMERGENCY CONTACT
+──────────────────────────────────────────────────────────
+Name     : Mrs. [NAME_REDACTED] (Mother)
+Phone    : [PHONE_REDACTED]
+[NAME_REDACTED]    : [EMAIL_REDACTED]
+[NAME_REDACTED]  : [AADHAAR_REDACTED]

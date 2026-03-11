@@ -1,0 +1,336 @@
+{
+  "file_id": "567b9702-ede6-4600-a266-dbd37bd3f082",
+  "filename": "resume_pii.txt",
+  "processed_at": "2026-03-07T08:07:51.749870",
+  "masking_mode": "redact",
+  "total_pii_found": 38,
+  "pii_detected": {
+    "email": [
+      "aarav.mehta@gmail.com",
+      "aarav.work@company.in",
+      "manager@techcorp.in",
+      "hr@startupxyz.com",
+      "priya.sharma@hospital.in",
+      "rohan.verma@company.com",
+      "kavya.mehta@family.com"
+    ],
+    "phone": [
+      "+91 9876543210",
+      "9999988888",
+      "9000012345",
+      "8000023456",
+      "8765432109",
+      "7654321098",
+      "9988776655"
+    ],
+    "pan": [
+      "ABCDE1234F",
+      "AAPFU0939F",
+      "PQRST9012U"
+    ],
+    "aadhaar": [
+      "4821 7391 6625",
+      "123456789012",
+      "4111 1111 1111",
+      "1234 5678 9012",
+      "5555 7391 8821"
+    ],
+    "ip": [
+      "192.168.1.105"
+    ],
+    "credit_card": [
+      "4111 1111 1111 1234"
+    ],
+    "pincode": [
+      "380001"
+    ],
+    "name": [
+      "\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550",
+      "Aarav Mehta\nDate of Birth",
+      "Patel Nagar",
+      "Near Railway Station",
+      "Bangalore",
+      "Priya Sharma",
+      "Email",
+      "Rohan Verma",
+      "Kavya Mehta",
+      "Aadhaar"
+    ],
+    "city": [
+      "Ahmedabad",
+      "Gujarat",
+      "US"
+    ]
+  },
+  "pii_entities": [
+    {
+      "type": "EMAIL",
+      "value": "aarav.mehta@gmail.com",
+      "start": 238,
+      "end": 259,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "aarav.work@company.in",
+      "start": 278,
+      "end": 299,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "manager@techcorp.in",
+      "start": 1931,
+      "end": 1950,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "hr@startupxyz.com",
+      "start": 2051,
+      "end": 2068,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "priya.sharma@hospital.in",
+      "start": 2193,
+      "end": 2217,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "rohan.verma@company.com",
+      "start": 2303,
+      "end": 2326,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "kavya.mehta@family.com",
+      "start": 2547,
+      "end": 2569,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "+91 9876543210",
+      "start": 318,
+      "end": 332,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9999988888",
+      "start": 351,
+      "end": 361,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9000012345",
+      "start": 1960,
+      "end": 1970,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "8000023456",
+      "start": 2078,
+      "end": 2088,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "8765432109",
+      "start": 2231,
+      "end": 2241,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "7654321098",
+      "start": 2340,
+      "end": 2350,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9988776655",
+      "start": 2525,
+      "end": 2535,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "ABCDE1234F",
+      "start": 595,
+      "end": 605,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAPFU0939F",
+      "start": 955,
+      "end": 965,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "PQRST9012U",
+      "start": 2388,
+      "end": 2398,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "4821 7391 6625",
+      "start": 562,
+      "end": 576,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "123456789012",
+      "start": 859,
+      "end": 871,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "4111 1111 1111",
+      "start": 987,
+      "end": 1001,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "1234 5678 9012",
+      "start": 2255,
+      "end": 2269,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "5555 7391 8821",
+      "start": 2581,
+      "end": 2595,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.105",
+      "start": 1258,
+      "end": 1271,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "4111 1111 1111 1234",
+      "start": 987,
+      "end": 1006,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "380001",
+      "start": 458,
+      "end": 464,
+      "method": "regex"
+    },
+    {
+      "type": "NAME",
+      "value": "\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550",
+      "start": 17,
+      "end": 73,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Aarav Mehta\nDate of Birth",
+      "start": 173,
+      "end": 198,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Patel Nagar",
+      "start": 384,
+      "end": 395,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Near Railway Station",
+      "start": 397,
+      "end": 417,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Ahmedabad",
+      "start": 437,
+      "end": 446,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Gujarat",
+      "start": 448,
+      "end": 455,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "US",
+      "start": 1313,
+      "end": 1315,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Bangalore",
+      "start": 1888,
+      "end": 1897,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Priya Sharma",
+      "start": 2167,
+      "end": 2179,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Email",
+      "start": 2183,
+      "end": 2188,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Rohan Verma",
+      "start": 2278,
+      "end": 2289,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Kavya Mehta",
+      "start": 2493,
+      "end": 2504,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Aadhaar",
+      "start": 2570,
+      "end": 2577,
+      "method": "spacy"
+    }
+  ],
+  "original_text": "CURRICULUM VITAE\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n\nPERSONAL INFORMATION\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nName            : Aarav Mehta\nDate of Birth   : 15th August 1990\nEmail           : aarav.mehta@gmail.com\nAlternate Email : aarav.work@company.in\nPhone           : +91 9876543210\nAlternate Phone : 9999988888\nAddress         : 42, Patel Nagar, Near Railway Station,\n                  Ahmedabad, Gujarat - 380001\n\nIDENTITY DOCUMENTS\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nAadhaar Number  : 4821 7391 6625\nPAN Card        : ABCDE1234F\nPassport No     : A1234567\nVoter ID        : GJA1234567\nDriving License : GJ0220140012345\nVehicle Number  : GJ01AB1234\n\nFINANCIAL DETAILS\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nBank            : State Bank of India\nAccount Number  : 123456789012\nIFSC Code       : SBIN0001234\nBranch          : Ahmedabad Main\nGSTIN           : 24AAPFU0939F1ZV\nCredit Card     : 4111 1111 1111 1234\n\nDIGITAL IDENTITY\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nLinkedIn        : linkedin.com/in/aarav-mehta\nUsername        : aarav_mehta_90\nPassword        : Aarav@Secure#2024\nAPI Key         : sk-NhR9xK2pQ7mL4wT6yZ3\nIP Address      : 192.168.1.105\nMAC Address     : 00:1A:2B:3C:4D:5E\nSSN (US visa)   : 123-45-6789\n\nOBJECTIVE\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nExperienced software engineer with 8+ years in full-stack\ndevelopment and cybersecurity, seeking a senior role in a\ntechnology company focused on data protection.\n\nEDUCATION\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nB.Tech Computer Science    \u2014 IIT Bombay         (2008-2012)\nM.Tech Cybersecurity       \u2014 Nirma University   (2012-2014)\n\nWORK EXPERIENCE\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nSenior Software Engineer\nTechCorp India Pvt. Ltd., Bangalore (June 2016 \u2013 Present)\n  Contact: manager@techcorp.in | Phone: 9000012345\n\nSoftware Developer\nStartupXYZ Pvt. Ltd., Pune (Jan 2014 \u2013 May 2016)\n  Contact: hr@startupxyz.com | Phone: 8000023456\n\nREFERENCES\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n1. Dr. Priya Sharma\n   Email   : priya.sharma@hospital.in\n   Phone   : 8765432109\n   Aadhaar : 1234 5678 9012\n\n2. Mr. Rohan Verma\n   Email   : rohan.verma@company.com\n   Phone   : 7654321098\n   Vehicle : GJ05CD5678\n   PAN     : PQRST9012U\n\nEMERGENCY CONTACT\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nName     : Mrs. Kavya Mehta (Mother)\nPhone    : 9988776655\nEmail    : kavya.mehta@family.com\nAadhaar  : 5555 7391 8821\n",
+  "sanitized_text": "CURRICULUM VITAE\n[NAME_REDACTED]\n\nPERSONAL INFORMATION\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nName            : [NAME_REDACTED]   : 15th August 1990\n[NAME_REDACTED]           : [EMAIL_REDACTED]\nAlternate [NAME_REDACTED] : [EMAIL_REDACTED]\nPhone           : [PHONE_REDACTED]\nAlternate Phone : [PHONE_REDACTED]\nAddress         : 42, [NAME_REDACTED], [NAME_REDACTED],\n                  [CITY_REDACTED], [CITY_REDACTED] - [PINCODE_REDACTED]\n\nIDENTITY DOCUMENTS\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n[NAME_REDACTED] Number  : [AADHAAR_REDACTED]\nPAN Card        : [PAN_REDACTED]\nPassport No     : A1234567\nVoter ID        : GJA1234567\nDriving License : GJ0220140012345\nVehicle Number  : GJ01AB1234\n\nFINANCIAL DETAILS\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nBank            : State Bank of India\nAccount Number  : [AADHAAR_REDACTED]\nIFSC Code       : SBIN0001234\nBranch          : [CITY_REDACTED] Main\nGSTIN           : 24[PAN_REDACTED]1ZV\nCredit Card     : [AADHAAR_REDACTED] 1234\n\nDIGITAL IDENTITY\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nLinkedIn        : linkedin.com/in/aarav-mehta\nUsername        : aarav_mehta_90\nPassword        : Aarav@Secure#2024\nAPI Key         : sk-NhR9xK2pQ7mL4wT6yZ3\nIP Address      : [IP_REDACTED]\nMAC Address     : 00:1A:2B:3C:4D:5E\nSSN ([CITY_REDACTED] visa)   : 123-45-6789\n\nOBJECTIVE\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nExperienced software engineer with 8+ years in full-stack\ndevelopment and cybersecurity, seeking a senior role in a\ntechnology company focused on data protection.\n\nEDUCATION\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nB.Tech Computer Science    \u2014 IIT Bombay         (2008-2012)\nM.Tech Cybersecurity       \u2014 Nirma University   (2012-2014)\n\nWORK EXPERIENCE\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nSenior Software Engineer\nTechCorp India Pvt. Ltd., [NAME_REDACTED] (June 2016 \u2013 Present)\n  Contact: [EMAIL_REDACTED] | Phone: [PHONE_REDACTED]\n\nSoftware Developer\nStartupXYZ Pvt. Ltd., Pune (Jan 2014 \u2013 May 2016)\n  Contact: [EMAIL_REDACTED] | Phone: [PHONE_REDACTED]\n\nREFERENCES\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n1. Dr. [NAME_REDACTED]\n   [NAME_REDACTED]   : [EMAIL_REDACTED]\n   Phone   : [PHONE_REDACTED]\n   [NAME_REDACTED] : [AADHAAR_REDACTED]\n\n2. Mr. [NAME_REDACTED]\n   [NAME_REDACTED]   : [EMAIL_REDACTED]\n   Phone   : [PHONE_REDACTED]\n   Vehicle : GJ05CD5678\n   PAN     : [PAN_REDACTED]\n\nEMERGENCY CONTACT\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nName     : Mrs. [NAME_REDACTED] (Mother)\nPhone    : [PHONE_REDACTED]\n[NAME_REDACTED]    : [EMAIL_REDACTED]\n[NAME_REDACTED]  : [AADHAAR_REDACTED]\n",
+  "status": "success"
+}

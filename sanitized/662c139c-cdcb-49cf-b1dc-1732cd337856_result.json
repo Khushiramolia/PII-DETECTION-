@@ -1,0 +1,64 @@
+{
+  "file_id": "662c139c-cdcb-49cf-b1dc-1732cd337856",
+  "filename": "sample_pii.txt",
+  "processed_at": "2026-03-07T09:23:06.746222",
+  "masking_mode": "redact",
+  "total_pii_found": 5,
+  "pii_detected": {
+    "email": [
+      "jane.smith@gmail.com"
+    ],
+    "ip": [
+      "192.168.1.45"
+    ],
+    "credit_card": [
+      "4111-2222-3333-4444"
+    ],
+    "name": [
+      "Jane Smith"
+    ],
+    "city": [
+      "Springfield"
+    ]
+  },
+  "pii_entities": [
+    {
+      "type": "EMAIL",
+      "value": "jane.smith@gmail.com",
+      "start": 24,
+      "end": 44,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.45",
+      "start": 120,
+      "end": 132,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "4111-2222-3333-4444",
+      "start": 146,
+      "end": 165,
+      "method": "regex"
+    },
+    {
+      "type": "NAME",
+      "value": "Jane Smith",
+      "start": 6,
+      "end": 16,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Springfield",
+      "start": 94,
+      "end": 105,
+      "method": "spacy"
+    }
+  ],
+  "original_text": "User: Jane Smith\nEmail: jane.smith@gmail.com\nPhone: (555) 010-9988\nAddress: 123 Maple Avenue, Springfield, IL 62704\nIP: 192.168.1.45\nCredit Card: 4111-2222-3333-4444",
+  "sanitized_text": "User: [NAME_REDACTED]\nEmail: [EMAIL_REDACTED]\nPhone: (555) 010-9988\nAddress: 123 Maple Avenue, [CITY_REDACTED], IL 62704\nIP: [IP_REDACTED]\nCredit Card: [MASKED]",
+  "status": "success"
+}

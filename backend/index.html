@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sentinel Ultra | Neon Edition</title>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Outfit:wght@300;600&family=Fira+Code&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #020205;
+      --accent: #00f2ff;
+      --danger: #ff0055;
+      --success: #00ff88;
+      --warning: #ffaa00;
+      --glass: rgba(255, 255, 255, 0.03);
+    }
+
+    body { margin: 0; background: var(--bg); color: #fff; font-family: 'Outfit', sans-serif; overflow: hidden; }
+
+    /* Animated Scanline Background */
+    body::before {
+      content: ""; position: fixed; inset: 0;
+      background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+                  linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+      background-size: 100% 4px, 3px 100%; z-index: 10; pointer-events: none;
+    }
+
+    .app { display: grid; grid-template-columns: 80px 1fr 350px; height: 100vh; }
+
+    /* Catchy PII Highlighting */
+    .pii-glitch {
+      position: relative;
+      display: inline-block;
+      padding: 2px 8px;
+      font-family: 'Fira Code', monospace;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(90deg, var(--danger), #ff00c8);
+      border-radius: 4px;
+      text-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+      box-shadow: 0 0 15px rgba(255, 0, 85, 0.5);
+      cursor: pointer;
+      animation: pulse-glow 1.5s infinite alternate;
+    }
+
+    @keyframes pulse-glow {
+      from { box-shadow: 0 0 5px var(--danger); filter: brightness(1); }
+      to { box-shadow: 0 0 20px var(--danger); filter: brightness(1.3); }
+    }
+
+    .pii-glitch:hover {
+      animation: glitch-anim 0.2s infinite;
+      background: var(--success);
+      box-shadow: 0 0 25px var(--success);
+    }
+
+    @keyframes glitch-anim {
+      0% { transform: translate(0); }
+      20% { transform: translate(-2px, 2px); }
+      40% { transform: translate(-2px, -2px); }
+      60% { transform: translate(2px, 2px); }
+      80% { transform: translate(2px, -2px); }
+      100% { transform: translate(0); }
+    }
+
+    /* Sidebar icons */
+    .icon-nav {
+      background: #000; border-right: 1px solid var(--glass);
+      display: flex; flex-direction: column; align-items: center; padding: 20px 0; gap: 30px;
+    }
+    .icon-btn { 
+      width: 45px; height: 45px; border-radius: 12px; border: 1px solid var(--glass);
+      display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s;
+    }
+    .icon-btn:hover { background: var(--accent); color: #000; box-shadow: 0 0 15px var(--accent); }
+
+    /* Inspection Panel */
+    .inspector {
+      background: rgba(10, 10, 15, 0.9); backdrop-filter: blur(20px);
+      border-left: 1px solid var(--glass); padding: 30px;
+    }
+
+    .category-chip {
+      display: flex; align-items: center; gap: 10px; padding: 15px;
+      background: var(--glass); border: 1px solid var(--border);
+      border-radius: 12px; margin-bottom: 10px; cursor: pointer; transition: 0.3s;
+    }
+    .category-chip:hover { background: rgba(255,255,255,0.1); border-color: var(--accent); }
+
+    .chart-fill {
+      height: 8px; border-radius: 4px; background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState } = React;
+
+    const App = () => {
+      const [focusPII, setFocusPII] = useState({ type: 'NONE', value: 'SELECT DATA' });
+
+      const piiData = [
+        { type: 'EMAIL', val: 'john.doe@protonmail.com', display: 'j***@proton.me' },
+        { type: 'CREDIT_CARD', val: '4532-1102-9903-4421', display: '****-****-****-4421' },
+        { type: 'IP_ADDRESS', val: '192.168.0.1', display: '192.168.***.***' }
+      ];
+
+      return (
+        <div className="app">
+          <aside className="icon-nav">
+             <div className="icon-btn">📡</div>
+             <div className="icon-btn">🛡️</div>
+             <div className="icon-btn">🧬</div>
+             <div className="icon-btn" style={{marginTop:'auto'}}>⚙️</div>
+          </aside>
+
+          <main style={{padding:'50px', overflowY:'auto'}}>
+            <h1 style={{fontFamily:'Orbitron', letterSpacing:'4px', color: 'var(--accent)'}}>PHASE_SCANNER_v4</h1>
+            <p style={{color:'#666', marginBottom:'40px'}}>CLICK ANY HIGHLIGHTED ENTITY TO DECRYPT METADATA</p>
+
+            <div style={{background:'#050508', border:'1px solid var(--glass)', padding:'40px', borderRadius:'24px', lineHeight:'2.5', fontSize:'1.2rem'}}>
+               Incoming secure buffer... <br/>
+               The subject <span className="pii-glitch" onClick={() => setFocusPII({type:'USER', value:'John Doe'})}>IDENTITY_LOCKED</span> 
+               attempted to access the vault from <span className="pii-glitch" onClick={() => setFocusPII({type:'IP', value:'10.0.4.22'})}>NETWORK_NODE</span>. <br/>
+               Transaction approved via <span className="pii-glitch" onClick={() => setFocusPII({type:'CARD', value:'Visa Gold **** 1120'})}>PAYMENT_PORTAL</span>. <br/>
+               Verification sent to <span className="pii-glitch" onClick={() => setFocusPII({type:'EMAIL', value:'j.doe@sentinel.io'})}>COMMS_CHANNEL</span>.
+            </div>
+
+            <div style={{marginTop:'50px', display:'grid', gridTemplateColumns:'1fr 1fr', gap:'20px'}}>
+               <div style={{padding:'20px', background: 'linear-gradient(to bottom right, #0a0a0f, #150022)', borderRadius:'15px', border:'1px solid var(--glass)'}}>
+                  <div style={{fontSize:'0.7rem', color:'var(--accent)'}}>NEURAL CONFIDENCE</div>
+                  <div style={{fontSize:'2.5rem', fontWeight:'bold'}}>98.2<span style={{fontSize:'1rem'}}>%</span></div>
+                  <div className="chart-fill" style={{width:'98%'}}></div>
+               </div>
+               <div style={{padding:'20px', background: 'linear-gradient(to bottom right, #0a0a0f, #220011)', borderRadius:'15px', border:'1px solid var(--glass)'}}>
+                  <div style={{fontSize:'0.7rem', color:'var(--danger)'}}>RISK QUOTIENT</div>
+                  <div style={{fontSize:'2.5rem', fontWeight:'bold'}}>0.04<span style={{fontSize:'1rem'}}>%</span></div>
+                  <div className="chart-fill" style={{width:'4%', background:'var(--danger)', boxShadow:'0 0 10px var(--danger)'}}></div>
+               </div>
+            </div>
+          </main>
+
+          <aside className="inspector">
+             <h3 style={{fontFamily:'Orbitron', fontSize:'0.9rem', marginBottom:'30px', borderBottom:'1px solid var(--glass)', paddingBottom:'10px'}}>ENTITY_INSPECTOR</h3>
+             
+             <div style={{textAlign:'center', padding:'30px 0'}}>
+                <div style={{fontSize:'0.6rem', color:'#888', marginBottom:'5px'}}>ACTIVE_SELECTION</div>
+                <div style={{fontSize:'1.5rem', fontWeight:'bold', color:'var(--accent)'}}>{focusPII.type}</div>
+                <div style={{fontFamily:'Fira Code', marginTop:'10px', background:'rgba(255,255,255,0.05)', padding:'10px', borderRadius:'8px'}}>{focusPII.value}</div>
+             </div>
+
+             <div style={{marginTop:'20px'}}>
+                <div className="category-chip">
+                   <div style={{width:'10px', height:'10px', background:'var(--success)', borderRadius:'50%'}}></div>
+                   <div style={{flex:1}}>Aadhaar Masking</div>
+                   <div style={{fontSize:'0.7rem', opacity:0.5}}>ACTIVE</div>
+                </div>
+                <div className="category-chip">
+                   <div style={{width:'10px', height:'10px', background:'var(--danger)', borderRadius:'50%'}}></div>
+                   <div style={{flex:1}}>Pan Detection</div>
+                   <div style={{fontSize:'0.7rem', opacity:0.5}}>STANDBY</div>
+                </div>
+                <div className="category-chip">
+                   <div style={{width:'10px', height:'10px', background:'var(--warning)', borderRadius:'50%'}}></div>
+                   <div style={{flex:1}}>Global GDPR</div>
+                   <div style={{fontSize:'0.7rem', opacity:0.5}}>SYCHRONIZING</div>
+                </div>
+             </div>
+             
+             <button style={{width:'100%', padding:'15px', marginTop:'40px', background:'transparent', border:'1px solid var(--accent)', color:'var(--accent)', borderRadius:'50px', fontWeight:'bold', cursor:'pointer', fontFamily:'Orbitron'}}>
+                FORCE_REDACTION
+             </button>
+          </aside>
+        </div>
+      );
+    };
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(<App />);
+  </script>
+</body>
+</html>

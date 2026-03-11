@@ -1,0 +1,1050 @@
+{
+  "file_id": "1d2e5d49-85ce-4eeb-83f8-a07aa3f84b12",
+  "filename": "customers.sql",
+  "processed_at": "2026-03-06T15:10:06.436477",
+  "masking_mode": "redact",
+  "total_pii_found": 127,
+  "pii_detected": {
+    "email": [
+      "aarav.mehta@gmail.com",
+      "priya.sharma@hospital.in",
+      "rohan.verma@company.com",
+      "kavya.nair@example.com",
+      "arjun.patel@startup.io",
+      "sneha.iyer@personal.com",
+      "vikram.g@personal.net",
+      "ananya.das@gmail.com",
+      "rahul.singh@rediffmail.com",
+      "meera.reddy@outlook.com",
+      "sneha@corp.com",
+      "vikram@corp.com",
+      "ananya@corp.com"
+    ],
+    "phone": [
+      "+91 9876543210",
+      "8765432109",
+      "9876543210",
+      "7654321098",
+      "6789012345",
+      "8888888818",
+      "9988776655",
+      "7890123456",
+      "8877665544",
+      "7828224631",
+      "9123456780",
+      "+91-9234567801",
+      "9345678912",
+      "9456789023",
+      "9567890134",
+      "9876500001",
+      "9234567801",
+      "9876500002",
+      "9876500003"
+    ],
+    "pan": [
+      "ABCDE1234F",
+      "AAPFU0939F",
+      "XYZAB5678C",
+      "AABCU9603R",
+      "PQRST9012U",
+      "AAACR5055K",
+      "DEFGH6789I",
+      "AAACS6582D",
+      "MNOPQ3456R",
+      "STUVW7890X",
+      "AAGCS4699D",
+      "YZABC8901D",
+      "AAAFG4721R",
+      "EFGHI2345J",
+      "AAAHD8349B",
+      "HIJKL6789M",
+      "AAAGR1234B",
+      "NOPQR2345S",
+      "AAAFM9832K"
+    ],
+    "aadhaar": [
+      "4821 7391 6625",
+      "123456789012",
+      "1234 5678 9012",
+      "987654321098",
+      "9876 5432 1098",
+      "456789012345",
+      "5555 7391 8821",
+      "789012345678",
+      "3333 2222 1111",
+      "234567890123",
+      "7890 1234 5678",
+      "345678901234",
+      "8901 2345 6789",
+      "9012 3456 7890",
+      "567890123456",
+      "6789 0123 4567",
+      "678901234567",
+      "2345 6789 0123"
+    ],
+    "ip": [
+      "192.168.1.101",
+      "10.0.0.55",
+      "172.16.0.10",
+      "192.0.2.50",
+      "203.0.113.1",
+      "198.51.100.5",
+      "10.10.10.10",
+      "172.31.0.1",
+      "192.168.100.5",
+      "203.0.113.50",
+      "192.168.1.10",
+      "192.168.1.11",
+      "192.168.1.12"
+    ],
+    "credit_card": [
+      "4111111111111234",
+      "5500005555555559",
+      "4012888888881881",
+      "4222222222222",
+      "378282246310005",
+      "5425233430109903"
+    ],
+    "pincode": [
+      "380001",
+      "560001",
+      "110024",
+      "600002",
+      "411001",
+      "600090",
+      "110070",
+      "700091",
+      "211001",
+      "500033"
+    ],
+    "name": [
+      "Aarav Mehta'",
+      "Patel Nagar",
+      "Priya Sharma'",
+      "Bangalore",
+      "Karnataka",
+      "Rohan Verma'",
+      "DEFGH6789I",
+      "Anna Salai",
+      "Ground Floor'",
+      "Tamil Nadu'",
+      "Arjun Patel'",
+      "Sneha Iyer'",
+      "Vikram Gupta'",
+      "Vasant Kunj Phase II'",
+      "Kolkata",
+      "Rahul Singh'",
+      "PUNB0009012",
+      "Meera Reddy'",
+      "Jubilee Hills Road",
+      "Sunita Gupta'"
+    ],
+    "city": [
+      "Delhi",
+      "Koregaon Park",
+      "Salt Lake",
+      "Opp",
+      "Telangana"
+    ],
+    "address": [
+      "Nagar",
+      "Lane",
+      "Sector",
+      "Road"
+    ]
+  },
+  "pii_entities": [
+    {
+      "type": "EMAIL",
+      "value": "aarav.mehta@gmail.com",
+      "start": 18,
+      "end": 39,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "priya.sharma@hospital.in",
+      "start": 302,
+      "end": 326,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "rohan.verma@company.com",
+      "start": 581,
+      "end": 604,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "kavya.nair@example.com",
+      "start": 862,
+      "end": 884,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "arjun.patel@startup.io",
+      "start": 1141,
+      "end": 1163,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "sneha.iyer@personal.com",
+      "start": 1422,
+      "end": 1445,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "vikram.g@personal.net",
+      "start": 1704,
+      "end": 1725,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "ananya.das@gmail.com",
+      "start": 1985,
+      "end": 2005,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "rahul.singh@rediffmail.com",
+      "start": 2265,
+      "end": 2291,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "meera.reddy@outlook.com",
+      "start": 2548,
+      "end": 2571,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "sneha@corp.com",
+      "start": 2833,
+      "end": 2847,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "vikram@corp.com",
+      "start": 3027,
+      "end": 3042,
+      "method": "regex"
+    },
+    {
+      "type": "EMAIL",
+      "value": "ananya@corp.com",
+      "start": 3221,
+      "end": 3236,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "+91 9876543210",
+      "start": 47,
+      "end": 61,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "8765432109",
+      "start": 332,
+      "end": 342,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9876543210",
+      "start": 494,
+      "end": 504,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "7654321098",
+      "start": 611,
+      "end": 621,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "6789012345",
+      "start": 775,
+      "end": 785,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "8888888818",
+      "start": 810,
+      "end": 820,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9988776655",
+      "start": 892,
+      "end": 902,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "7890123456",
+      "start": 1054,
+      "end": 1064,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "8877665544",
+      "start": 1171,
+      "end": 1181,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "7828224631",
+      "start": 1368,
+      "end": 1378,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9123456780",
+      "start": 1452,
+      "end": 1462,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "+91-9234567801",
+      "start": 1734,
+      "end": 1748,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9345678912",
+      "start": 2015,
+      "end": 2025,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9456789023",
+      "start": 2295,
+      "end": 2305,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9567890134",
+      "start": 2578,
+      "end": 2588,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9876500001",
+      "start": 2969,
+      "end": 2979,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9234567801",
+      "start": 3075,
+      "end": 3085,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9876500002",
+      "start": 3163,
+      "end": 3173,
+      "method": "regex"
+    },
+    {
+      "type": "PHONE",
+      "value": "9876500003",
+      "start": 3356,
+      "end": 3366,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "ABCDE1234F",
+      "start": 83,
+      "end": 93,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAPFU0939F",
+      "start": 194,
+      "end": 204,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "XYZAB5678C",
+      "start": 367,
+      "end": 377,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AABCU9603R",
+      "start": 477,
+      "end": 487,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "PQRST9012U",
+      "start": 646,
+      "end": 656,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAACR5055K",
+      "start": 756,
+      "end": 766,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "DEFGH6789I",
+      "start": 927,
+      "end": 937,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAACS6582D",
+      "start": 1037,
+      "end": 1047,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "MNOPQ3456R",
+      "start": 1206,
+      "end": 1216,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "STUVW7890X",
+      "start": 1487,
+      "end": 1497,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAGCS4699D",
+      "start": 1597,
+      "end": 1607,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "YZABC8901D",
+      "start": 1769,
+      "end": 1779,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAAFG4721R",
+      "start": 1879,
+      "end": 1889,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "EFGHI2345J",
+      "start": 2050,
+      "end": 2060,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAAHD8349B",
+      "start": 2160,
+      "end": 2170,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "HIJKL6789M",
+      "start": 2330,
+      "end": 2340,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAAGR1234B",
+      "start": 2440,
+      "end": 2450,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "NOPQR2345S",
+      "start": 2613,
+      "end": 2623,
+      "method": "regex"
+    },
+    {
+      "type": "PAN",
+      "value": "AAAFM9832K",
+      "start": 2722,
+      "end": 2732,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "4821 7391 6625",
+      "start": 65,
+      "end": 79,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "123456789012",
+      "start": 211,
+      "end": 223,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "1234 5678 9012",
+      "start": 349,
+      "end": 363,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "987654321098",
+      "start": 494,
+      "end": 506,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "9876 5432 1098",
+      "start": 628,
+      "end": 642,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "456789012345",
+      "start": 773,
+      "end": 785,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "5555 7391 8821",
+      "start": 909,
+      "end": 923,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "789012345678",
+      "start": 1054,
+      "end": 1066,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "3333 2222 1111",
+      "start": 1188,
+      "end": 1202,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "234567890123",
+      "start": 1333,
+      "end": 1345,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "7890 1234 5678",
+      "start": 1469,
+      "end": 1483,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "345678901234",
+      "start": 1614,
+      "end": 1626,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "8901 2345 6789",
+      "start": 1751,
+      "end": 1765,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "9012 3456 7890",
+      "start": 2032,
+      "end": 2046,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "567890123456",
+      "start": 2177,
+      "end": 2189,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "6789 0123 4567",
+      "start": 2312,
+      "end": 2326,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "678901234567",
+      "start": 2457,
+      "end": 2469,
+      "method": "regex"
+    },
+    {
+      "type": "AADHAAR",
+      "value": "2345 6789 0123",
+      "start": 2595,
+      "end": 2609,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.101",
+      "start": 264,
+      "end": 277,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "10.0.0.55",
+      "start": 547,
+      "end": 556,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "172.16.0.10",
+      "start": 826,
+      "end": 837,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.0.2.50",
+      "start": 1106,
+      "end": 1116,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "203.0.113.1",
+      "start": 1386,
+      "end": 1397,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "198.51.100.5",
+      "start": 1667,
+      "end": 1679,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "10.10.10.10",
+      "start": 1949,
+      "end": 1960,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "172.31.0.1",
+      "start": 2230,
+      "end": 2240,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.100.5",
+      "start": 2510,
+      "end": 2523,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "203.0.113.50",
+      "start": 2792,
+      "end": 2804,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.10",
+      "start": 2983,
+      "end": 2995,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.11",
+      "start": 3177,
+      "end": 3189,
+      "method": "regex"
+    },
+    {
+      "type": "IP",
+      "value": "192.168.1.12",
+      "start": 3370,
+      "end": 3382,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "4111111111111234",
+      "start": 244,
+      "end": 260,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "5500005555555559",
+      "start": 527,
+      "end": 543,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "4012888888881881",
+      "start": 806,
+      "end": 822,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "4222222222222",
+      "start": 1087,
+      "end": 1100,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "378282246310005",
+      "start": 1367,
+      "end": 1382,
+      "method": "regex"
+    },
+    {
+      "type": "CREDIT_CARD",
+      "value": "5425233430109903",
+      "start": 1929,
+      "end": 1945,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "380001",
+      "start": 182,
+      "end": 188,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "560001",
+      "start": 465,
+      "end": 471,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "110024",
+      "start": 744,
+      "end": 750,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "600002",
+      "start": 1025,
+      "end": 1031,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "411001",
+      "start": 1304,
+      "end": 1310,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "600090",
+      "start": 1585,
+      "end": 1591,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "110070",
+      "start": 1867,
+      "end": 1873,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "700091",
+      "start": 2148,
+      "end": 2154,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "211001",
+      "start": 2428,
+      "end": 2434,
+      "method": "regex"
+    },
+    {
+      "type": "PINCODE",
+      "value": "500033",
+      "start": 2710,
+      "end": 2716,
+      "method": "regex"
+    },
+    {
+      "type": "NAME",
+      "value": "Aarav Mehta'",
+      "start": 1,
+      "end": 13,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Patel Nagar",
+      "start": 115,
+      "end": 126,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Priya Sharma'",
+      "start": 285,
+      "end": 298,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Bangalore",
+      "start": 435,
+      "end": 444,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Karnataka",
+      "start": 448,
+      "end": 457,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Rohan Verma'",
+      "start": 564,
+      "end": 576,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Delhi",
+      "start": 714,
+      "end": 719,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "DEFGH6789I",
+      "start": 927,
+      "end": 937,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Anna Salai",
+      "start": 959,
+      "end": 969,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Ground Floor'",
+      "start": 971,
+      "end": 984,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Tamil Nadu'",
+      "start": 1008,
+      "end": 1019,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Arjun Patel'",
+      "start": 1124,
+      "end": 1136,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Koregaon Park",
+      "start": 1237,
+      "end": 1250,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Sneha Iyer'",
+      "start": 1405,
+      "end": 1416,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Vikram Gupta'",
+      "start": 1687,
+      "end": 1700,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Vasant Kunj Phase II'",
+      "start": 1806,
+      "end": 1827,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Salt Lake",
+      "start": 2082,
+      "end": 2091,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Kolkata",
+      "start": 2118,
+      "end": 2125,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Rahul Singh'",
+      "start": 2248,
+      "end": 2260,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Opp",
+      "start": 2376,
+      "end": 2379,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "PUNB0009012",
+      "start": 2475,
+      "end": 2486,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Meera Reddy'",
+      "start": 2531,
+      "end": 2543,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Jubilee Hills Road",
+      "start": 2645,
+      "end": 2663,
+      "method": "spacy"
+    },
+    {
+      "type": "CITY",
+      "value": "Telangana",
+      "start": 2693,
+      "end": 2702,
+      "method": "spacy"
+    },
+    {
+      "type": "NAME",
+      "value": "Sunita Gupta'",
+      "start": 3147,
+      "end": 3160,
+      "method": "spacy"
+    },
+    {
+      "type": "ADDRESS",
+      "value": "Nagar",
+      "start": 121,
+      "end": 126,
+      "method": "rule"
+    },
+    {
+      "type": "ADDRESS",
+      "value": "Lane",
+      "start": 1532,
+      "end": 1536,
+      "method": "rule"
+    },
+    {
+      "type": "ADDRESS",
+      "value": "Sector",
+      "start": 2093,
+      "end": 2099,
+      "method": "rule"
+    },
+    {
+      "type": "ADDRESS",
+      "value": "Road",
+      "start": 402,
+      "end": 406,
+      "method": "rule"
+    }
+  ],
+  "original_text": "'Aarav Mehta',   'aarav.mehta@gmail.com',     '+91 9876543210', '4821 7391 6625', 'ABCDE1234F', '1990-08-15', '42, Patel Nagar, Near Railway Station', 'Ahmedabad', 'Gujarat',       '380001', '24AAPFU0939F1ZV', '123456789012',   'SBIN0001234', '4111111111111234', '192.168.1.101'),\n  ('Priya Sharma',  'priya.sharma@hospital.in',   '8765432109',    '1234 5678 9012', 'XYZAB5678C', '1985-03-22', '15, MG Road, 2nd Floor',               'Bangalore', 'Karnataka',     '560001', '29AABCU9603R1ZX', '987654321098',   'HDFC0002345', '5500005555555559', '10.0.0.55'),\n  ('Rohan Verma',   'rohan.verma@company.com',    '7654321098',    '9876 5432 1098', 'PQRST9012U', '1992-11-10', '7, Lajpat Nagar Block C',              'Delhi',     'Delhi',         '110024', '07AAACR5055K1ZA', '456789012345',   'ICIC0003456', '4012888888881881', '172.16.0.10'),\n  ('Kavya Nair',    'kavya.nair@example.com',     '9988776655',    '5555 7391 8821', 'DEFGH6789I', '1995-06-30', '23, Anna Salai, Ground Floor',         'Chennai',   'Tamil Nadu',    '600002', '33AAACS6582D1ZN', '789012345678',   'AXIS0004567', '4222222222222',   '192.0.2.50'),\n  ('Arjun Patel',   'arjun.patel@startup.io',     '8877665544',    '3333 2222 1111', 'MNOPQ3456R', '1988-01-25', '9, Koregaon Park, Apt 4B',             'Pune',      'Maharashtra',   '411001', '27AAPFU0939F1ZV', '234567890123',   'KOTAK0005678', '378282246310005', '203.0.113.1'),\n  ('Sneha Iyer',    'sneha.iyer@personal.com',    '9123456780',    '7890 1234 5678', 'STUVW7890X', '1993-07-14', '5, Besant Nagar, Lane 2',              'Chennai',   'Tamil Nadu',    '600090', '33AAGCS4699D1ZU', '345678901234',   'HDFC0006789', '4111111111111234', '198.51.100.5'),\n  ('Vikram Gupta',  'vikram.g@personal.net',      '+91-9234567801','8901 2345 6789', 'YZABC8901D', '1991-09-03', 'Flat 4B, Vasant Kunj Phase II',        'Delhi',     'Delhi',         '110070', '07AAAFG4721R1ZM', '456789012345',   'ICIC0007890', '5425233430109903', '10.10.10.10'),\n  ('Ananya Das',    'ananya.das@gmail.com',       '9345678912',    '9012 3456 7890', 'EFGHI2345J', '1994-12-19', '12, Salt Lake, Sector V',              'Kolkata',   'West Bengal',   '700091', '19AAAHD8349B1ZK', '567890123456',   'SBIN0008901', '4012888888881881', '172.31.0.1'),\n  ('Rahul Singh',   'rahul.singh@rediffmail.com', '9456789023',    '6789 0123 4567', 'HIJKL6789M', '1987-04-11', '101, Civil Lines, Opp. Park',          'Allahabad', 'Uttar Pradesh', '211001', '09AAAGR1234B1ZC', '678901234567',   'PUNB0009012', '5500005555555559', '192.168.100.5'),\n  ('Meera Reddy',   'meera.reddy@outlook.com',    '9567890134',    '2345 6789 0123', 'NOPQR2345S', '1996-08-27', '88, Jubilee Hills Road No. 10',       'Hyderabad', 'Telangana',     '500033', '36AAAFM9832K1ZL', '789012345678',   'ANDB0010123', '4111111111111234', '203.0.113.50'\n'EMP001', 'Sneha Iyer',   'sneha@corp.com',   'sneha.iyer@personal.com',  '9123456780', '7890 1234 5678', 'STUVW7890X', 'A1234567', 'TN07GH3456', 'Ramesh Iyer',  '9876500001', '192.168.1.10'),\n('EMP002', 'Vikram Gupta', 'vikram@corp.com',  'vikram.g@personal.net',    '9234567801', '8901 2345 6789', 'YZABC8901D', 'B9876543', 'DL01KL2345', 'Sunita Gupta', '9876500002', '192.168.1.11'),\n('EMP003', 'Ananya Das',   'ananya@corp.com',  'ananya.das@gmail.com',     '9345678912', '9012 3456 7890', 'EFGHI2345J', 'C5555555', 'WB02MN6789', 'Tapas Das',   '9876500003', '192.168.1.12'\n",
+  "sanitized_text": "'[NAME_REDACTED],   '[EMAIL_REDACTED]',     '[PHONE_REDACTED]', '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1990-08-15', '42, [NAME_REDACTED], Near Railway Station', 'Ahmedabad', 'Gujarat',       '[PINCODE_REDACTED]', '24[PAN_REDACTED]1ZV', '[AADHAAR_REDACTED]',   'SBIN0001234', '[MASKED]', '[IP_REDACTED]'),\n  ('[NAME_REDACTED],  '[EMAIL_REDACTED]',   '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1985-03-22', '15, MG [ADDRESS_REDACTED], 2nd Floor',               '[NAME_REDACTED]', '[NAME_REDACTED]',     '[PINCODE_REDACTED]', '29[PAN_REDACTED]1ZX', '9[PHONE_REDACTED]8',   'HDFC0002345', '[MASKED]', '[IP_REDACTED]'),\n  ('[NAME_REDACTED],   '[EMAIL_REDACTED]',    '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1992-11-10', '7, Lajpat [ADDRESS_REDACTED] Block C',              '[CITY_REDACTED]',     '[CITY_REDACTED]',         '[PINCODE_REDACTED]', '07[PAN_REDACTED]1ZA', '45[PHONE_REDACTED]',   'ICIC0003456', '4012[PHONE_REDACTED]81', '[IP_REDACTED]'),\n  ('Kavya Nair',    '[EMAIL_REDACTED]',     '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1995-06-30', '23, [NAME_REDACTED], [NAME_REDACTED],         'Chennai',   '[NAME_REDACTED],    '[PINCODE_REDACTED]', '33[PAN_REDACTED]1ZN', '[PHONE_REDACTED]78',   'AXIS0004567', '[MASKED]',   '[IP_REDACTED]'),\n  ('[NAME_REDACTED],   '[EMAIL_REDACTED]',     '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1988-01-25', '9, [CITY_REDACTED], Apt 4B',             'Pune',      'Maharashtra',   '[PINCODE_REDACTED]', '27[PAN_REDACTED]1ZV', '[AADHAAR_REDACTED]',   'KOTAK0005678', '3[PHONE_REDACTED]0005', '[IP_REDACTED]'),\n  ('[NAME_REDACTED],    '[EMAIL_REDACTED]',    '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1993-07-14', '5, Besant [ADDRESS_REDACTED], [ADDRESS_REDACTED] 2',              'Chennai',   '[NAME_REDACTED],    '[PINCODE_REDACTED]', '33[PAN_REDACTED]1ZU', '[AADHAAR_REDACTED]',   'HDFC0006789', '[MASKED]', '[IP_REDACTED]'),\n  ('[NAME_REDACTED],  '[EMAIL_REDACTED]',      '[PHONE_REDACTED]','[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1991-09-03', 'Flat 4B, [NAME_REDACTED],        '[CITY_REDACTED]',     '[CITY_REDACTED]',         '[PINCODE_REDACTED]', '07[PAN_REDACTED]1ZM', '45[PHONE_REDACTED]',   'ICIC0007890', '[MASKED]', '[IP_REDACTED]'),\n  ('Ananya Das',    '[EMAIL_REDACTED]',       '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1994-12-19', '12, [CITY_REDACTED], [ADDRESS_REDACTED] V',              '[NAME_REDACTED]',   'West Bengal',   '[PINCODE_REDACTED]', '19[PAN_REDACTED]1ZK', '5[PHONE_REDACTED]6',   'SBIN0008901', '4012[PHONE_REDACTED]81', '[IP_REDACTED]'),\n  ('[NAME_REDACTED],   '[EMAIL_REDACTED]', '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1987-04-11', '101, Civil Lines, [CITY_REDACTED]. Park',          'Allahabad', 'Uttar Pradesh', '[PINCODE_REDACTED]', '09[PAN_REDACTED]1ZC', '[PHONE_REDACTED]67',   '[NAME_REDACTED]', '[MASKED]', '[IP_REDACTED]'),\n  ('[NAME_REDACTED],   '[EMAIL_REDACTED]',    '[PHONE_REDACTED]',    '[AADHAAR_REDACTED]', '[PAN_REDACTED]', '1996-08-27', '88, [NAME_REDACTED] No. 10',       'Hyderabad', '[CITY_REDACTED]',     '[PINCODE_REDACTED]', '36[PAN_REDACTED]1ZL', '[PHONE_REDACTED]78',   'ANDB0010123', '[MASKED]', '[IP_REDACTED]'\n'EMP001', '[NAME_REDACTED],   '[EMAIL_REDACTED]',   '[EMAIL_REDACTED]',  '[PHONE_REDACTED]', '[AADHAAR_REDACTED]', '[PAN_REDACTED]', 'A1234567', 'TN07GH3456', 'Ramesh Iyer',  '[PHONE_REDACTED]', '[IP_REDACTED]'),\n('EMP002', '[NAME_REDACTED], '[EMAIL_REDACTED]',  '[EMAIL_REDACTED]',    '[PHONE_REDACTED]', '[AADHAAR_REDACTED]', '[PAN_REDACTED]', 'B9876543', 'DL01KL2345', '[NAME_REDACTED], '[PHONE_REDACTED]', '[IP_REDACTED]'),\n('EMP003', 'Ananya Das',   '[EMAIL_REDACTED]',  '[EMAIL_REDACTED]',     '[PHONE_REDACTED]', '[AADHAAR_REDACTED]', '[PAN_REDACTED]', 'C5555555', 'WB02MN6789', 'Tapas Das',   '[PHONE_REDACTED]', '[IP_REDACTED]'\n",
+  "status": "success"
+}
